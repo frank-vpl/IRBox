@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> **This project has moved to [Veloce Desktop](https://github.com/frank-vpl/Veloce-Desktop).**
+>
+> IRBox is archived and no longer maintained. Please use Veloce Desktop instead:
+> https://github.com/frank-vpl/Veloce-Desktop
+
+---
+
 <div align="center">
 
 # 🌐 IRBox Client
